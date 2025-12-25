@@ -1,0 +1,78 @@
+@font-face {
+    font-family: 'Montern';
+    src: url('./assets/fonts/Montern.ttf');
+}
+
+:root {
+    margin: 0;
+    padding: 0;
+    font-size: 0.9rem;
+}
+
+body {
+    background-image: url("./assets/images/background.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: calc(100vw - 20em);
+    height: calc(100vh - 10em);
+    padding: 5em 10em;
+    margin: 0;
+    color: white;
+    font-family: Helvetica, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: Montern, serif;
+}
+
+h3 {
+    margin: 0.5em 0;
+    font-size: 1.4em;
+}
+
+div:has(> section) {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: calc(100vh - 10em - 10em);
+    width: calc(100vw - 20em);
+}
+
+section {
+    font-size: 1.25em;
+    height: calc(100% - 3.5em);
+    width: calc((100vw - 20em - 2em - 4em) / 4);
+    background-color: rgba(50, 53, 73, 0.29);
+    border: 1px solid rgba(255, 255, 255, 0.47);
+    border-radius: 0.5em;
+    padding: 1em;
+}
+
+ul {
+    padding-left: 0;
+    margin: 0;
+    list-style: none;
+    height: calc(100% - 1em - 1.4em - 0.5em);
+    overflow: scroll;
+}
+
+li {
+    height: 2em;
+    padding-bottom: 1em;
+    font-size: 0.95em;
+    display: flex;
+    align-items: center;
+}
+
+.vegetarian {
+    color: lightgreen;
+}
+
+:not(li) > img {
+    transform: translateY(0.5em);
+}
+
+li > img {
+    padding-right: 0.5em;
+}

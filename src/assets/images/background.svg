@@ -1,0 +1,55 @@
+<svg id="visual" viewBox="0 0 900 600" width="900" height="600" xmlns="http://www.w3.org/2000/svg" version="1.1">
+    <rect x="0" y="0" width="900" height="600" fill="#001220"/>
+    <defs>
+        <linearGradient id="grad1_0" x1="33.3%" y1="100%" x2="100%" y2="0%">
+            <stop offset="20%" stop-color="#46669d" stop-opacity="1"/>
+            <stop offset="80%" stop-color="#46669d" stop-opacity="1"/>
+        </linearGradient>
+    </defs>
+    <defs>
+        <linearGradient id="grad1_1" x1="33.3%" y1="100%" x2="100%" y2="0%">
+            <stop offset="20%" stop-color="#46669d" stop-opacity="1"/>
+            <stop offset="80%" stop-color="#1c3b5b" stop-opacity="1"/>
+        </linearGradient>
+    </defs>
+    <defs>
+        <linearGradient id="grad1_2" x1="33.3%" y1="100%" x2="100%" y2="0%">
+            <stop offset="20%" stop-color="#001220" stop-opacity="1"/>
+            <stop offset="80%" stop-color="#1c3b5b" stop-opacity="1"/>
+        </linearGradient>
+    </defs>
+    <defs>
+        <linearGradient id="grad2_0" x1="0%" y1="100%" x2="66.7%" y2="0%">
+            <stop offset="20%" stop-color="#46669d" stop-opacity="1"/>
+            <stop offset="80%" stop-color="#46669d" stop-opacity="1"/>
+        </linearGradient>
+    </defs>
+    <defs>
+        <linearGradient id="grad2_1" x1="0%" y1="100%" x2="66.7%" y2="0%">
+            <stop offset="20%" stop-color="#1c3b5b" stop-opacity="1"/>
+            <stop offset="80%" stop-color="#46669d" stop-opacity="1"/>
+        </linearGradient>
+    </defs>
+    <defs>
+        <linearGradient id="grad2_2" x1="0%" y1="100%" x2="66.7%" y2="0%">
+            <stop offset="20%" stop-color="#1c3b5b" stop-opacity="1"/>
+            <stop offset="80%" stop-color="#001220" stop-opacity="1"/>
+        </linearGradient>
+    </defs>
+    <g transform="translate(900, 600)">
+        <path d="M-432.7 0C-395.3 -36 -357.9 -72 -341.4 -110.9C-325 -149.8 -329.4 -191.6 -317.9 -231C-306.4 -270.4 -279 -307.4 -246.3 -339C-213.6 -370.6 -175.6 -396.8 -133.7 -411.5C-91.8 -426.2 -45.9 -429.4 0 -432.7L0 0Z"
+              fill="#0d263c"/>
+        <path d="M-288.4 0C-263.5 -24 -238.6 -48 -227.6 -74C-216.6 -99.9 -219.6 -127.7 -212 -154C-204.3 -180.3 -186 -204.9 -164.2 -226C-142.4 -247.1 -117.1 -264.5 -89.1 -274.3C-61.2 -284.1 -30.6 -286.3 0 -288.4L0 0Z"
+              fill="#30507b"/>
+        <path d="M-144.2 0C-131.8 -12 -119.3 -24 -113.8 -37C-108.3 -49.9 -109.8 -63.9 -106 -77C-102.1 -90.1 -93 -102.5 -82.1 -113C-71.2 -123.5 -58.5 -132.3 -44.6 -137.2C-30.6 -142.1 -15.3 -143.1 0 -144.2L0 0Z"
+              fill="#46669d"/>
+    </g>
+    <g transform="translate(0, 0)">
+        <path d="M432.7 0C431 48.3 429.3 96.6 409 132.9C388.6 169.2 349.5 193.5 325.2 236.3C301 279.1 291.6 340.5 254.3 350C217 359.6 151.8 317.3 104.8 322.4C57.7 327.5 28.9 380.1 0 432.7L0 0Z"
+              fill="#0d263c"/>
+        <path d="M288.4 0C287.3 32.2 286.2 64.4 272.6 88.6C259 112.8 233 129 216.8 157.5C200.7 186.1 194.4 227 169.5 233.4C144.7 239.7 101.2 211.5 69.8 214.9C38.5 218.4 19.2 253.4 0 288.4L0 0Z"
+              fill="#30507b"/>
+        <path d="M144.2 0C143.7 16.1 143.1 32.2 136.3 44.3C129.5 56.4 116.5 64.5 108.4 78.8C100.3 93 97.2 113.5 84.8 116.7C72.3 119.9 50.6 105.8 34.9 107.5C19.2 109.2 9.6 126.7 0 144.2L0 0Z"
+              fill="#46669d"/>
+    </g>
+</svg>
